@@ -1,0 +1,24 @@
+node_modules
+**/node_modules
+**/.next
+**/.wxt
+**/.output
+.vercel
+.env*
+**/.env*
+/supabase/
+/scripts/
+Assets/Client Training Data
+coverage
+*.log
+**/*.tsbuildinfo
+.qa
+/apps/windows/
+/artifacts/windows/
+/apps/android/
+/artifacts/android/
+/artifacts/android-tools/
+/artifacts/admin-default-backups/
+/artifacts/billing-backups/
+/artifacts/extension-*/
+/artifacts/

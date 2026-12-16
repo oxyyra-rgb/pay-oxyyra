@@ -1,0 +1,23 @@
+.oxyyra-plan-card{--plan-accent:#35d07f;display:flex;flex-direction:column;min-width:0;min-height:470px;padding:24px;border:0;border-radius:22px;background:#141613;box-shadow:none;color:#edf0e9;text-align:left}
+.oxyyra-plan-card.recommended{background:#19251b}
+.oxyyra-plan-card>.plan-badge-slot{height:28px;min-height:28px;margin:0 0 9px}
+.oxyyra-plan-card>.plan-badge-slot>em{display:inline-block;margin:0;padding:5px 8px;border-radius:999px;background:#243829;color:var(--plan-accent);font-size:8px;font-style:normal;font-weight:600;line-height:1.4}
+.oxyyra-plan-card>header{display:flex;flex-direction:column;justify-content:flex-start;gap:20px;min-height:126px}
+.oxyyra-plan-card h3{margin:0;font-size:18px;font-weight:600;line-height:1.3;color:var(--plan-accent)}
+.oxyyra-plan-card header p{margin:8px 0 0;font-size:11px;line-height:1.5;color:#95998f;min-height:33px}
+.oxyyra-plan-card header>span{font-size:12px;color:#969b90;line-height:1.4}
+.oxyyra-plan-card header>span strong{font-size:clamp(24px,2.1vw,32px);font-weight:600;letter-spacing:-1px;color:#edf0e9}
+.oxyyra-plan-card>.plan-includes-label{margin:20px 0 0;font-size:11px;font-weight:500;color:#d1d6cb}
+.oxyyra-plan-card>.plan-limit{padding:0;background:transparent;margin:12px 0 0;display:flex;align-items:baseline;gap:7px;min-height:27px}
+.oxyyra-plan-card>.plan-limit strong{color:#e6e9e1;font-size:19px;font-weight:550}
+.oxyyra-plan-card>.plan-limit span{font-size:10px;line-height:1.5;color:#969b90}
+.oxyyra-plan-card>ul{display:flex;flex-direction:column;list-style:none;padding:0;font-size:11px;gap:12px;margin:18px 0 26px;color:#a5ab9e;min-height:170px}
+.oxyyra-plan-card>ul>li{display:flex;align-items:flex-start;gap:8px;line-height:1.6;font-size:inherit;color:inherit}
+.oxyyra-plan-card>ul>li svg{color:#6e9979;width:15px;height:15px;flex-shrink:0;margin-top:1px}
+.oxyyra-plan-card>button{display:flex;align-items:center;justify-content:center;width:100%;margin-top:auto;border:0;border-radius:999px;min-height:40px;height:auto;padding:12px 8px;background:var(--plan-accent);color:#08140d;font:inherit;font-size:11px;font-weight:600;gap:7px;cursor:pointer;box-shadow:none}
+.oxyyra-plan-card>button:disabled{background:#293027;color:#8c9686;cursor:not-allowed}
+.oxyyra-plan-card>button:focus-visible{outline:none;background:#73eaa5;color:#08140d;box-shadow:none}
+@media(max-width:1050px){.oxyyra-plan-card header>span strong{font-size:30px}}
+@media(max-width:760px){.oxyyra-plan-card{min-height:0;padding:24px;border-radius:20px}.oxyyra-plan-card>header{min-height:0;gap:16px}.oxyyra-plan-card header p{min-height:0}.oxyyra-plan-card header>span strong{font-size:32px}.oxyyra-plan-card>ul{min-height:0;font-size:12px;gap:13px}.oxyyra-plan-card>button{min-height:44px;font-size:12px}}
+.oxyyra-plan-card>.plan-limit{margin-top:20px;flex-wrap:wrap;row-gap:2px}
+@media(max-width:760px){.oxyyra-plan-card{padding:22px}.oxyyra-plan-card>.plan-badge-slot:empty{display:none}.oxyyra-plan-card>.plan-badge-slot{height:auto;min-height:0;margin-bottom:14px}.oxyyra-plan-card>header{gap:12px}.oxyyra-plan-card header p{margin-top:4px}.oxyyra-plan-card>.plan-limit span{font-size:12px}.oxyyra-plan-card>ul{margin:16px 0 20px;gap:10px}}
