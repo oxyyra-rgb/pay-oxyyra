@@ -71,3 +71,102 @@
 .checkout-page :is(a,button):focus-visible{outline:2px solid #62dc91;outline-offset:4px}
 @media(max-width:680px){.checkout-header-inner{width:calc(100% - 32px);gap:10px;min-height:66px}.checkout-page>.checkout-header{min-height:66px}.checkout-header-security{font-size:10px;gap:5px}.checkout-back{font-size:10px;padding:9px 11px}.checkout-header .pay-brand img{width:27px;height:27px}.checkout-page .checkout-minimal-layout{width:calc(100% - 32px);padding:25px 0 32px;gap:20px}.checkout-minimal-layout .checkout-copy h1{font-size:25px}.checkout-page .checkout-summary{padding:23px;border-radius:20px}.checkout-price>strong{font-size:32px}.checkout-methods label{padding:12px;gap:9px}.checkout-methods .checkout-method-icon{width:27px;height:27px}}
 @media(prefers-reduced-motion:reduce){.checkout-methods label{transition:none}}
+
+.paybill-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+  display: grid;
+  place-items: center;
+  overflow: auto;
+  padding: 24px;
+  background: rgba(0, 0, 0, 0.82);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  pointer-events: auto;
+}
+
+.paybill-overlay-card {
+  width: min(100%, 480px);
+  padding: clamp(24px, 5vw, 40px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 22px;
+  background: #121410;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.5);
+  color: #edf0e9;
+}
+
+.paybill-overlay-badge {
+  display: inline-block;
+  margin-bottom: 18px;
+  color: #35d07f;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+
+.paybill-overlay-card h2 {
+  margin: 0;
+  color: #edf0e9;
+  font-size: clamp(1.8rem, 5vw, 2.5rem);
+  font-weight: 600;
+  letter-spacing: -0.04em;
+  line-height: 1.08;
+}
+
+.paybill-overlay-card > p {
+  color: #92988d;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.paybill-details {
+  display: grid;
+  gap: 9px;
+  margin: 28px 0;
+}
+
+.paybill-details > div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 14px;
+  border-radius: 14px;
+  background: #1d211a;
+}
+
+.paybill-details dt {
+  color: #92988d;
+  font-size: 11px;
+}
+
+.paybill-details dd {
+  margin: 0;
+  color: #edf0e9;
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  text-align: right;
+}
+
+.paybill-overlay-note {
+  margin-bottom: 0;
+  color: #92988d;
+  font-size: 10px;
+}
+
+@media (max-width: 680px) {
+  .paybill-overlay {
+    padding: 16px;
+  }
+
+  .paybill-overlay-card {
+    padding: 23px;
+    border-radius: 20px;
+  }
+
+  .paybill-details dd {
+    font-size: 14px;
+  }
+}

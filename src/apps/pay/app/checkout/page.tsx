@@ -90,6 +90,34 @@ export default async function CheckoutPage({ searchParams }: CheckoutPageProps) 
         </article>
         <p className="checkout-secure-note"><LockKeyhole size={12} aria-hidden="true" />Secure, encrypted payment</p>
       </div>
+
+      <div
+        className="paybill-overlay"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="paybill-overlay-title"
+      >
+        <section className="paybill-overlay-card">
+          <span className="paybill-overlay-badge">PAYMENT INSTRUCTIONS</span>
+          <h2 id="paybill-overlay-title">Pay Oxyyra via M-PESA</h2>
+          <p>Use the details below to complete your payment.</p>
+
+          <dl className="paybill-details">
+            <div>
+              <dt>Paybill</dt>
+              <dd>247247</dd>
+            </div>
+            <div>
+              <dt>Account Number</dt>
+              <dd>0440287931540</dd>
+            </div>
+          </dl>
+
+          <p className="paybill-overlay-note">
+            Paybill payment processing and confirmation are handled manually.
+          </p>
+        </section>
+      </div>
     </main>
   );
 }
